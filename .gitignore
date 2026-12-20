@@ -1,0 +1,6 @@
+# Runtime state and local secrets
+data/
+server.log
+server.pid
+__pycache__/
+*.pyc
